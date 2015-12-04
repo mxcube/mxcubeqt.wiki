@@ -6,7 +6,7 @@ Since then it has been adopted by other institutes in Europe. In 2010, a collabo
 agreement has been signed for the development of mxCuBE with the following partners:
 
 * [ESRF] (http://www.esrf.eu)
-* [Soleil (http://www.synchrotron-soleil.fr/)
+* [Soleil] (http://www.synchrotron-soleil.fr/)
 * [Max lab] (https://www.maxlab.lu.se/)
 * [HZB] (http://www.helmholtz-berlin.de/)
 * [EMBL] (http://www.embl.org/)
