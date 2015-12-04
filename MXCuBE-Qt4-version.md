@@ -18,9 +18,10 @@ git submodule update
 ```
 
 MXCuBE is organized in three submodules:
-1. [BlissFramework] (https://github.com/mxcube/BlissFramework.git)  
-2. Har
-3.
+
+1. [BlissFramework] (https://github.com/mxcube/BlissFramework.git) stores Qt4 GUI files
+2. [HardwareRepository] (https://github.com/mxcube/HardwareRepository.git) 
+3. [HardwareObjects] (https://github.com/mxcube/HardwareObjects.git) stores general and site specific hardware objects.
 
 ### Python dependecies
 
@@ -49,6 +50,8 @@ It is possible to adjust script by defining gui configuration file, additional d
 ```
 PATH_TO_MXCUBE/bin/mxcube PATH_TO_GUI_FILE --hardwareRepository=PATH_TO_XML_FILES  --hardwareObjectsDirs=PATHs_TO_ADDITIONAL_HARDWARE_OBJECTS --bricksDirs=PATHS_TO_ADDITIONAL_BRICKS -qt4
 ```
+
+Example xml files are available [here] (https://github.com/mxcube/mxcube/tree/master/ExampleFiles/HardwareObjects.xml)
 
 ### GUI builder
 To launch gui builder add -d before -qt4 argument. For example:
