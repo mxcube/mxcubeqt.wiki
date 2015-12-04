@@ -34,7 +34,7 @@ MXCuBE is organized in three submodules:
 * [jsonpickle](https://pypi.python.org/pypi/jsonpickle/0.7.0)
 * [scipy stack] (http://www.scipy.org/install.html)
 
-If Ubuntu/Debian used then dependencies can be obtained with command:
+Ubuntu/Debian:
 
 ```
 sudo apt-get install python-qt4, python-gevent, python-louie, python-jsonpickle, python-numpy, python-scipy, python-matplotlib, python-suds, pymca 
