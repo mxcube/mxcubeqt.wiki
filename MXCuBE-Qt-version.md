@@ -19,8 +19,8 @@ git submodule update
 
 MXCuBE is organized in three submodules:
 
-1. [BlissFramework] (https://github.com/mxcube/BlissFramework.git) stores Qt4 GUI files
-2. [HardwareRepository] (https://github.com/mxcube/HardwareRepository.git) 
+1. [BlissFramework] (https://github.com/mxcube/BlissFramework.git) store gui framework
+2. [HardwareRepository] (https://github.com/mxcube/HardwareRepository.git)
 3. [HardwareObjects] (https://github.com/mxcube/HardwareObjects.git) stores general and site specific hardware objects.
 
 ### Python dependecies
