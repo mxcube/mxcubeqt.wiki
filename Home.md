@@ -16,5 +16,5 @@ agreement has been signed for the development of mxCuBE with the following partn
 
 MXCuBE is available as a Qt standalone application and as a web application optimized for remote access. 
 For more detailed information, setup and maintenance manuals, visit wiki page dedicated to each gui version of MXCuBE: 
-* [Qt version] (https://github.com/mxcube/mxcube/wiki/MXCuBE-Qt4-version)
+* [Qt version] (https://github.com/mxcube/mxcube/wiki/MXCuBE-Qt-version)
 * [Web version] (https://github.com/mxcube/mxcube/wiki/MXCuBE-web-application)
