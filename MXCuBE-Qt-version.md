@@ -51,6 +51,30 @@ It is possible to adjust script by defining gui configuration file, additional d
 PATH_TO_MXCUBE/bin/mxcube PATH_TO_GUI_FILE --hardwareRepository=PATH_TO_XML_FILES  --hardwareObjectsDirs=PATHs_TO_ADDITIONAL_HARDWARE_OBJECTS --bricksDirs=PATHS_TO_ADDITIONAL_BRICKS -qt4
 ```
 
+Command line arguments:
+```
+Usage: mxcube <GUI definition file> [options]
+
+Options:
+  -h, --help            show this help message and exit
+  --logFile=FILE        Log file
+  --logLevel=LOGLEVEL   Log level
+  --bricksDirs=dir1:dir2...dirN
+                        Additional directories for bricks search path (you can
+                        also use the CUSTOM_BRICKS_PATH environment variable)
+  --hardwareRepository=HOST:PORT
+                        Hardware Repository Server host:port (default to
+                        localhost:hwr) (you can also use
+                        HARDWARE_REPOSITORY_SERVER the environment variable)
+  --hardwareObjectsDirs=dir1:dir2...dirN
+                        Additional directories for Hardware Objects search
+                        path (you can also use the
+                        CUSTOM_HARDWARE_OBJECTS_PATH environment variable)
+  -d                    start GUI in Design mode
+  -m                    maximize main window
+  --no-border           does not show borders on main window
+```
+
 Example xml files are available [here] (https://github.com/mxcube/mxcube/tree/master/ExampleFiles/HardwareObjects.xml)
 
 ### GUI builder
