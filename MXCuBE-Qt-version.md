@@ -41,19 +41,9 @@ sudo apt-get install python-qt4, python-gevent, python-louie, python-jsonpickle,
 ```
 ### Running code
 
-Edit run_mxcube.csh script located in bin directory to run MXCuBE with default parameters:
+Use mxcube script located in bin directory to launch MXCuBE. Command line arguments are passed before qt version argument (-qt3 or -qt4):
 ```
-PATH_TO_MXCUBE/bin/mxcube --hardwareRepository=PATH_TO_MXCUBE/ExampleFiles/HardwareObjects.xml -qt4
-```
-In this case MXCuBE will start in Qt4 mode with GUI definition file Qt4_example_mxcube.gui.
-It is possible to adjust script by defining gui configuration file, additional directories for bricks and hardware objects. For example:
-```
-PATH_TO_MXCUBE/bin/mxcube PATH_TO_GUI_FILE --hardwareRepository=PATH_TO_XML_FILES  --hardwareObjectsDirs=PATHs_TO_ADDITIONAL_HARDWARE_OBJECTS --bricksDirs=PATHS_TO_ADDITIONAL_BRICKS -qt4
-```
-
-Command line arguments are passed before qt version argument (-qt3 or -qt4):
-```
-Usage: mxcube <GUI definition file> [options]
+Usage: mxcube <GUI definition file> [options] [-qt3 or -qt4]
 
 Options:
   -h, --help            show this help message and exit
@@ -73,6 +63,16 @@ Options:
   -d                    start GUI in Design mode
   -m                    maximize main window
   --no-border           does not show borders on main window
+```
+
+Edit run_mxcube.csh script located in bin directory to run MXCuBE with default parameters:
+```
+PATH_TO_MXCUBE/bin/mxcube --hardwareRepository=PATH_TO_MXCUBE/ExampleFiles/HardwareObjects.xml -qt4
+```
+In this case MXCuBE will start in Qt4 mode with GUI definition file Qt4_example_mxcube.gui.
+It is possible to adjust script by defining gui configuration file, additional directories for bricks and hardware objects. For example:
+```
+PATH_TO_MXCUBE/bin/mxcube PATH_TO_GUI_FILE --hardwareRepository=PATH_TO_XML_FILES  --hardwareObjectsDirs=PATHs_TO_ADDITIONAL_HARDWARE_OBJECTS --bricksDirs=PATHS_TO_ADDITIONAL_BRICKS -qt4
 ```
 
 Example xml files are available [here] (https://github.com/mxcube/mxcube/tree/master/ExampleFiles/HardwareObjects.xml)
