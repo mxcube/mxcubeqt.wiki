@@ -1,6 +1,6 @@
 MxCuBE-2.0 Documentation
 ========================
-MXCuBE stands for macromolecular xtallography customized beamline environment.
+MXCuBE stands for Macromolecular Xtallography CUstomized Beamline Environment.
 The project started in 2005 at [ESRF] (http://www.esrf.eu). 
 Since then it has been adopted by other institutes in Europe. In 2010, a collaboration
 agreement has been signed for the development of mxCuBE with the following partners:
