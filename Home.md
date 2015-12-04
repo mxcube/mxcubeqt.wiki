@@ -14,7 +14,7 @@ agreement has been signed for the development of mxCuBE with the following partn
 * [LBA] (https://www.cells.es/en)
 * [DESY] (https://www.desy.de)
 
-MXCuBE is available as a Qt4 standalone application and as a web application optimized for remote access. 
+MXCuBE is available as a Qt standalone application and as a web application optimized for remote access. 
 For more detailed information, setup and maintenance manuals, visit wiki page dedicated to each gui version of MXCuBE: 
-* [Qt4 version] (https://github.com/mxcube/mxcube/wiki/MXCuBE-Qt4-version)
+* [Qt version] (https://github.com/mxcube/mxcube/wiki/MXCuBE-Qt4-version)
 * [Web version] (https://github.com/mxcube/mxcube/wiki/MXCuBE-web-application)
