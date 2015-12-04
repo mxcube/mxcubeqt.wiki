@@ -17,4 +17,8 @@ agreement has been signed for the development of mxCuBE with the following partn
 MxCuBE consist of 2 main parts:
 
 * Data acquisition control layer
-* A graphical user interface
+* A graphical user interface.
+
+
+
+
