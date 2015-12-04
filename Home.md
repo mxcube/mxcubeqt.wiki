@@ -14,15 +14,7 @@ agreement has been signed for the development of mxCuBE with the following partn
 * [LBA] (https://www.cells.es/en)
 * [DESY] (https://www.desy.de)
 
-MxCuBE consist of 2 main parts:
-
-* Data acquisition control layer
-* A graphical user interface.
-
-[How to setup and run Qt4 version] (https://github.com/mxcube/BlissFramework/wiki/How-to-install-and-run-MXCuBE-with-Qt4-graphics)
-
-Setup manual for web version
-
-
-
-
+MXCuBE is available as a Qt4 standalone application and as a web application optimized for remote access. 
+For more detailed information, setup and maintenance manuals, visit wiki page dedicated to each gui version of MXCuBE: 
+* [Qt4 version] (https://github.com/mxcube/mxcube/wiki/MXCuBE-Qt4-version)
+* [Web version] (https://github.com/mxcube/mxcube/wiki/MXCuBE-web-application)
