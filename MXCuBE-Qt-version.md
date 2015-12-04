@@ -65,7 +65,7 @@ Options:
   --no-border           does not show borders on main window
 ```
 
-Edit run_mxcube.csh script located in bin directory to run MXCuBE with default parameters:
+run_mxcube.csh script located in bin directory can be adjusted. For example to run MXCuBE with default parameters edit script:
 ```
 PATH_TO_MXCUBE/bin/mxcube --hardwareRepository=PATH_TO_MXCUBE/ExampleFiles/HardwareObjects.xml -qt4
 ```
