@@ -1,4 +1,4 @@
-MxCuBE-2.0 Documentation
+MxCuBE Documentation
 ========================
 MXCuBE stands for Macromolecular Xtallography CUstomized Beamline Environment.
 The project started in 2005 at [ESRF] (http://www.esrf.eu). 
@@ -18,6 +18,10 @@ MxCuBE consist of 2 main parts:
 
 * Data acquisition control layer
 * A graphical user interface.
+
+[How to setup and run Qt4 version] (https://github.com/mxcube/BlissFramework/wiki/How-to-install-and-run-MXCuBE-with-Qt4-graphics)
+
+Setup manual for web version
 
 
 
