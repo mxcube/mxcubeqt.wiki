@@ -51,7 +51,7 @@ It is possible to adjust script by defining gui configuration file, additional d
 PATH_TO_MXCUBE/bin/mxcube PATH_TO_GUI_FILE --hardwareRepository=PATH_TO_XML_FILES  --hardwareObjectsDirs=PATHs_TO_ADDITIONAL_HARDWARE_OBJECTS --bricksDirs=PATHS_TO_ADDITIONAL_BRICKS -qt4
 ```
 
-Command line arguments:
+Command line arguments are passed before qt version argument (-qt3 or -qt4):
 ```
 Usage: mxcube <GUI definition file> [options]
 
