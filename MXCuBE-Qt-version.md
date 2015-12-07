@@ -1,4 +1,4 @@
-MXCuBE is organized as a subset of several git submodules that are needed to run MXCuBE. 
+MXCuBE is organized as a subset of several git submodules that are necessary to run MXCuBE. 
 In this page a sequence how to get software code, install dependencies and execute software is described.
 
 MXCuBE has been tested with:
@@ -23,7 +23,7 @@ MXCuBE is organized in three submodules:
 2. [HardwareRepository] (https://github.com/mxcube/HardwareRepository.git)
 3. [HardwareObjects] (https://github.com/mxcube/HardwareObjects.git) stores general and site specific hardware objects.
 
-### Python dependecies
+### Python dependencies
 
 * Python (>= 2.6)
 * [Qt4] (http://doc.qt.io/qt-4.8/) and [PyQt] (https://riverbankcomputing.com/software/pyqt/intro) 
@@ -78,8 +78,9 @@ PATH_TO_MXCUBE/bin/mxcube PATH_TO_GUI_FILE --hardwareRepository=PATH_TO_XML_FILE
 Example xml files are available [here] (https://github.com/mxcube/mxcube/tree/master/ExampleFiles/HardwareObjects.xml)
 
 ### GUI builder
+GUI builder is used to define GUI layout. It is possible to add, edit or remove bricks, change brick parameters, edit signals and slots between bricks.
 To launch gui builder add -d before -qt4 argument. For example:
 ```
 PATH_TO_MXCUBE/bin/mxcube --hardwareRepository=PATH_TO_MXCUBE/ExampleFiles/HardwareObjects.xml -d -qt4
 ```
-In gui builder it is possible to add, edit or remove bricks. Change brick parameters, edit signals and slots between bricks. More about gui builder you can find here:
+More about gui builder you can find here:
