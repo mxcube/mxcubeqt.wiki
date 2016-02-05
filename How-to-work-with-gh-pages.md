@@ -1,4 +1,4 @@
-# Small manual on how to build and view gh-pages before pushing to the git.
+# How to build and view gh-pages before pushing to the git.
 
 In order to easily edit the web page using Markdown format and in order to view the results locally, people are using Jekyll. This is a Ruby tool. Here is how to install it on Linux:
 
