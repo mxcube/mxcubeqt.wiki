@@ -125,7 +125,8 @@ configuration file, additional directories for bricks and hardware objects. For 
    PATH_TO_MXCUBE/bin/mxcube PATH_TO_GUI_FILE --hardwareRepository=PATH_TO_XML_FILES  --hardwareObjectsDirs=PATHs_TO_ADDITIONAL_HARDWARE_OBJECTS --bricksDirs=PATHS_TO_ADDITIONAL_BRICKS -qt4 
 ```
 
-Example xml files are available `here <https://github.com/mxcube/mxcube/tree/master/ExampleFiles/HardwareObjects.xml>`_
+Example xml files
+* https://github.com/mxcube/mxcube/tree/master/ExampleFiles/HardwareObjects.xml
 
 ### 3.1. GUI builder
 
