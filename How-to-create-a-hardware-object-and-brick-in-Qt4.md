@@ -113,7 +113,8 @@ Brick contains a group box with title "Test brick" and a LineEdit to display som
 
 # 4. Add brick to the gui
 
-Start mxcube in designer mode (keyword argument **-d**) and find the new brick in the list of bricks. `__category__` of the brick sorts all bricks in categories. In the tree locate necessary place for the brick and by double clicking on the name, add the new brick to the gui.
+Start mxcube in designer mode (keyword argument **-d**) and find the new brick in the list of bricks. `__category__` of the brick sorts all bricks in categories. In the tree locate necessary place for the brick and by double clicking on the name, add the new brick to the gui. Save the gui file.
+
 After adding the brick to the gui you can change the name of the brick and edit its properties. Properties added in the code appear on the gui builder. For example `mnemonic` is a property used to link hardware object with a brick. 
 
 ```python
