@@ -107,10 +107,23 @@ class Qt4_TestBrick(BlissWidget):
                 self.test_ledit.setText(str(self.test_hwobj.get_property_one()))
 ```
 
-# 4. Add created brick to the gui
+Brick contains a group box with title "Test brick" and a LineEdit to display a value. Method properyChanged is used to process values of properties edited in the designer mode.
 
-Start mxcube in designer mode (keyword argument-d) and find the new brick in the list of bricks.
-Add brick to the necessary location.
-Link hardware object with the brick.
+# 4. Add brick to the gui
+
+Start mxcube in designer mode (keyword argument-d) and find the new brick in the list of bricks. __category__ of the brick sorts brick in the categories. In the tree locate necessary place for the brick and by double clicking on the name add brick to the gui.
+After adding brick to the gui you can change the name of the brick and edit it properties. Properties allow to customize brick. Properties added in the code appear on the gui builder. For example mnemonic is a property used to link hardware object with a brick.
+
+```python
+        # Properties ----------------------------------------------------------
+        self.addProperty('mnemonic', 'string', '')
+
+...
+def propertyChanged(self, property_name, old_values, new_value):
+        if property_name == "mnemonic":
+            self.test_hwobj = self.getHardwareObject(new_value)
+            if self.test_hwobj:
+                self.test_ledit.setText(str(self.test_hwobj.get_property_one()))
+```
 
 ![](https://github.com/mxcube/mxcube/blob/master/docs/source/images/qt_gui_builder.png)
