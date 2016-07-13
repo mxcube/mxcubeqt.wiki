@@ -1,10 +1,10 @@
-This tutorial describes how to create a simple hardware objects and brick in Qt4 version.
+This tutorial describes how to create a simple hardware objects and brick in the Qt4 version of MXCuBE.
 During the tutorial you will create a configuration xml for a hardware object, write a simple hardware object and add a brick to the graphical user interface.
 To start the tutorial a running mxcube version with Qt4 graphics needs to be installed.
 
 # 1. Create configuration xml file
 
-Location of configuration files is passed with keyword argument. `--hardwareRepository=`
+Location of configuration files is passed with keyword argument `--hardwareRepository=`.
 By default configuration files are located in the `ExampleFiles/HardwareObjects.xml` directory. 
 With text editor create a new xml file.
 
@@ -14,7 +14,7 @@ vi test-config.xml
 
 ```xml
 <object class="TestHardwareObject">
-  <property_one>0</property_one>
+  <property_one>123</property_one>
 </object>
 ```
 
@@ -39,17 +39,16 @@ class TestHardwareObject(HardwareObject):
 
     def init(self):
         self.property_one = self.getProperty("property_one")
-        print self.property_one
 
     def get_property_one(self):
         return self.property_one
 ```
 
-In the `__init__` method all attributes should be listed and in `init` initialized.
+In the `__init__` method all attributes should be listed and in `init` method initialized.
 
 # 3. Create brick
 
-Bricks are located in the Bricks directory. Name of the file should start with prefix **Qt4_**. 
+Bricks are located in the `Bricks` directory. Name of the file should start with prefix **Qt4_**. 
 
 ```bash
 vi Qt4_TestBrick.py
@@ -109,20 +108,22 @@ class Qt4_TestBrick(BlissWidget):
                 self.test_ledit.setText(str(self.test_hwobj.get_property_one()))
 ```
 
-Brick contains a group box with title "Test brick" and a LineEdit to display some value. Method `properyChanged` is used to process values of properties edited in the designer mode.
+Brick contains a group box with title "Test brick" and a LineEdit to display some value.
 
 # 4. Add brick to the gui
 
-Start mxcube in designer mode (keyword argument **-d**) and find the new brick in the list of bricks. `__category__` of the brick sorts all bricks in categories. In the tree locate necessary place for the brick and by double clicking on the name, add the new brick to the gui. Save the gui file.
+Start mxcube in designer mode (keyword argument **-d**) and find the name of the brick in the list of bricks. In this case you have to search for the name `Test` (postfix `Brick` is removed). `__category__` of a brick sorts all bricks in categories. 
 
-After adding the brick to the gui you can change the name of the brick and edit its properties. Properties added in the code appear on the gui builder. For example `mnemonic` is a property used to link hardware object with a brick. 
+In the tree locate necessary place for the brick and by double clicking on the name, add the new brick to the gui. Save the gui file.
+
+After adding the brick to the gui, you can change the name of the brick and edit its properties. Properties added in the code appear on the gui builder. For example `mnemonic` is a property used to link hardware object with a brick. 
 
 ```python
         # Properties ----------------------------------------------------------
         self.addProperty('mnemonic', 'string', '')
 ```
 
-Set the value of property `mnemonic` to `test-config` (name of xml config file).
+By clicking on the brick on the tree or on the gui preview, a table with properties is displayed. Set the value of property `mnemonic` to `test-config` (name of xml config file). 
 
 ```python
     def propertyChanged(self, property_name, old_values, new_value):
@@ -132,4 +133,6 @@ Set the value of property `mnemonic` to `test-config` (name of xml config file).
                 self.test_ledit.setText(str(self.test_hwobj.get_property_one()))
 ```
 
-Method `propertyChanged` is called once on the startup and is used to customize the brick. In this case property `mnemonic` is used to initialize hardware object and display a value on the graphics.
+Method `propertyChanged` is called once on the startup and is used to customize the brick. In this case property `mnemonic` is used to initialize hardware object and display value `123` on the LineEdit.
+
+More tutorials to be added...
