@@ -47,10 +47,10 @@ In the `__init__` method all attributes should be listed and in `init` initializ
 
 # 3. Create brick
 
-Bricks are located in the Bricks directory. 
+Bricks are located in the Bricks directory. Name of the file should start with prefix **Qt4_**. 
 
 ```bash
-vi TestBrick.py
+vi Qt4_TestBrick.py
 ```
 
 ```python
@@ -61,10 +61,10 @@ from BlissFramework.Qt4_BaseComponents import BlissWidget
 
 __category__ = "General"
 
-class Qt4_ExampleBrick(BlissWidget):
+class Qt4_TestBrick(BlissWidget):
 
-    def __init__(self):
-        BlissWidget.__init__(self)
+    def __init__(self, *args):
+        BlissWidget.__init__(self, *args)
 
         # Hardware objects ----------------------------------------------------
         self.test_hwobj = None
@@ -79,13 +79,20 @@ class Qt4_ExampleBrick(BlissWidget):
         # Slots ---------------------------------------------------------------
 
         # Graphic elements ----------------------------------------------------
-        self.test_ledit = QtGui.QLineEdit("", self)
+        _main_gbox = QtGui.QGroupBox("Test brick", self)
+        self.test_ledit = QtGui.QLineEdit("", _main_gbox)
 
         # Layout --------------------------------------------------------------
+        _main_gbox_vlayout = QtGui.QVBoxLayout(_main_gbox)
+        _main_gbox_vlayout.addWidget(self.test_ledit)
+        _main_gbox_vlayout.setSpacing(2)
+        _main_gbox_vlayout.setContentsMargins(0, 0, 0, 0)
+
         _main_vlayout = QtGui.QVBoxLayout(self)
-        _main_vlayout.addWidget(self.test_ledit)
-        _main_vlayout.setSpacing(2)
-        _main_vlayout.setContentsMargins(2, 2, 2, 2)
+        _main_vlayout.addWidget(_main_gbox)
+        _main_vlayout.addStretch()
+        _main_vlayout.setSpacing(0)
+        _main_vlayout.setContentsMargins(0, 0, 0, 0)
 
         # SizePolicies --------------------------------------------------------
 
@@ -96,7 +103,8 @@ class Qt4_ExampleBrick(BlissWidget):
     def propertyChanged(self, property_name, old_values, new_value):
         if property_name == "mnemonic":
             self.test_hwobj = self.getHardwareObject(new_value)
-            self.test_ledit.setText(str(self.test_hwobj.get_property_one()))
+            if self.test_hwobj:
+                self.test_ledit.setText(str(self.test_hwobj.get_property_one()))
 ```
 
 # 4. Add created brick to the gui
@@ -104,3 +112,5 @@ class Qt4_ExampleBrick(BlissWidget):
 Start mxcube in designer mode (keyword argument-d) and find the new brick in the list of bricks.
 Add brick to the necessary location.
 Link hardware object with the brick.
+
+![](https://github.com/mxcube/mxcube/blob/master/docs/source/images/qt_gui_builder.png)
