@@ -118,7 +118,6 @@ After adding brick to the gui you can change the name of the brick and edit it p
         # Properties ----------------------------------------------------------
         self.addProperty('mnemonic', 'string', '')
 
-...
 def propertyChanged(self, property_name, old_values, new_value):
         if property_name == "mnemonic":
             self.test_hwobj = self.getHardwareObject(new_value)
