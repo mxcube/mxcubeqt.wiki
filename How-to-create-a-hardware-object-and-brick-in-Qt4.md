@@ -98,3 +98,9 @@ class Qt4_ExampleBrick(BlissWidget):
             self.test_hwobj = self.getHardwareObject(new_value)
             self.test_ledit.setText(str(self.test_hwobj.get_property_one()))
 ```
+
+# 4. Add created brick to the gui
+
+Start mxcube in designer mode (keyword argument-d) and find the new brick in the list of bricks.
+Add brick to the necessary location.
+Link hardware object with the brick.
