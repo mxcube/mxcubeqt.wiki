@@ -6,6 +6,7 @@ To start the tutorial a running mxcube version with Qt4 graphics needs to be ins
 
 Location of configuration files is passed with keyword argument. `--hardwareRepository=`
 By default configuration files are located in the `ExampleFiles/HardwareObjects.xml` directory. 
+With text editor create a new xml file.
 
 ```bash
 vi test-config.xml
@@ -17,10 +18,10 @@ vi test-config.xml
 </object>
 ```
 
-Xml describes object with a class name `TestHardwareObject` and one property with name `property_one`.
+In this example configuration xml describes object with a class name `TestHardwareObject` and one property with name `property_one`.
 
 # 2. Create hardware object
-Hardware objects are located in the HardwareObjects directory. The name of the file and the class name of the hardware object have to mach with the object name in xml.
+Hardware objects are located in the `HardwareObjects` directory. The name of the file and the class name of the hardware object has to match with the object name in the xml.
 
 ```bash
 vi TestHardwareObject.py
@@ -107,11 +108,11 @@ class Qt4_TestBrick(BlissWidget):
                 self.test_ledit.setText(str(self.test_hwobj.get_property_one()))
 ```
 
-Brick contains a group box with title "Test brick" and a LineEdit to display a value. Method properyChanged is used to process values of properties edited in the designer mode.
+Brick contains a group box with title "Test brick" and a LineEdit to display some value. Method `properyChanged` is used to process values of properties edited in the designer mode.
 
 # 4. Add brick to the gui
 
-Start mxcube in designer mode (keyword argument-d) and find the new brick in the list of bricks. __category__ of the brick sorts brick in the categories. In the tree locate necessary place for the brick and by double clicking on the name add brick to the gui.
+Start mxcube in designer mode (keyword argument **-d**) and find the new brick in the list of bricks. `__category__` of the brick sorts brick in the categories. In the tree locate necessary place for the brick and by double clicking on the name add brick to the gui.
 After adding brick to the gui you can change the name of the brick and edit it properties. Properties allow to customize brick. Properties added in the code appear on the gui builder. For example mnemonic is a property used to link hardware object with a brick.
 
 ```python
