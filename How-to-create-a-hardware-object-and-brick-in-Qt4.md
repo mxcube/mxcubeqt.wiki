@@ -30,7 +30,7 @@ vi TestHardwareObject.py
 ```python
 from HardwareRepository.BaseHardwareObjects import HardwareObject
 
-class TestHardwareObject(HardwareObject)
+class TestHardwareObject(HardwareObject):
 
     def __init__(self, name):
         HardwareObject.__init__(self, name)
@@ -38,10 +38,11 @@ class TestHardwareObject(HardwareObject)
         self.property_one = None
 
     def init(self):
-        self.propery_one = self.getProperty("propery_one")
+        self.property_one = self.getProperty("property_one")
+        print self.property_one
 
     def get_property_one(self):
-        return self.propery_one
+        return self.property_one
 ```
 
 In the `__init__` method all attributes should be listed and in `init` initialized.
@@ -104,7 +105,7 @@ class Qt4_TestBrick(BlissWidget):
     def propertyChanged(self, property_name, old_values, new_value):
         if property_name == "mnemonic":
             self.test_hwobj = self.getHardwareObject(new_value)
-            if self.test_hwobj:
+            if self.test_hwobj is not None:
                 self.test_ledit.setText(str(self.test_hwobj.get_property_one()))
 ```
 
