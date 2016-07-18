@@ -1,1 +1,4 @@
-28.06. Lets start...
+# 2016.07.18.
+
+BlissFramework:
+* Splited property table in two tables. Second one displays properties starting with "hwobj_". It is used to indicate properties used to link hardware objects to the brick
