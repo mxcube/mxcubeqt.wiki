@@ -1,3 +1,8 @@
+# 2016.07.22
+
+mxcube:
+* More generic Qt4_MachineInfoBrick
+
 # 2016.07.18.
 
 BlissFramework:
