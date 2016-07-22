@@ -1,11 +1,11 @@
 # 2016.07.22
 
-## Bug fixes:
+## Bug fixes
 * Added lost feature to define names of sample changers in the Qt4_TreeBrick
 * Fixed osc_range and num_images limits if plate mode used
 * Fixed slow generation of a heat map for large grids.
 
-## Features:
+## Features
 * More generic Qt4_MachineInfoBrick
 * Added button to set oscillation range for mesh based on osc_range limit. Button appears in advanced_task next to osc_range if a grid is selected
 
