@@ -3,6 +3,12 @@
 ## Bug fixes
 * BlissFramework: Added input validators for Qt4_EnergyBrick, Qt4_AttenuatorsBrick and Qt4_ResolutionBrick. Paint red if value is not accepted and do not set value if Enter pressed
 
+## Features
+* Bricks/widgets/Qt4_plate_navigator_widget.py: new widget to navigate in plate
+* Bricks/Qt4_TreeBrick.py: added property usePlateNavigator. If True then display a checkbox "Plate navigator" that opens a plate navigator below the tree
+on sample clicked then initial values are set
+* Bricks/widgets/Qt4_widget_utils.py: change color to Orange when user edits a parameter.
+
 # 2016.07.22
 
 ## Bug fixes
