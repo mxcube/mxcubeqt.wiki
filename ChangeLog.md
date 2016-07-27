@@ -1,3 +1,8 @@
+#2016.07.27.
+
+## Bug fixes
+* BlissFramework: Added input validators for Qt4_EnergyBrick, Qt4_AttenuatorsBrick and Qt4_ResolutionBrick. Paint red if value is not accepted and do not set value if Enter pressed
+
 # 2016.07.22
 
 ## Bug fixes
