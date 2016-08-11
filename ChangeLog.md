@@ -1,3 +1,8 @@
+#2016.08.11.
+
+## Bug fixes
+* BlissFramework: fixed and tested remote connection. 
+
 #2016.07.27.
 
 ## Bug fixes
