@@ -1,7 +1,9 @@
 #2016.08.11.
 
 ## Bug fixes
-* BlissFramework: fixed and tested remote connection. 
+BlissFramework:
+* Fixed and tested remote connection. 
+* Added comment property to the widget properties
 
 #2016.07.27.
 
