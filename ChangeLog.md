@@ -2,6 +2,19 @@
 
 * Feature: swap points of a helical line
 
+#2016.09.21
+
+* Feature: added jupyter notebook and UnitTest hardware objects. To start use the notebook use command line:       ```jupyter-notebook mxcube_jupyter_notebook.ipynb```
+
+#2016.09.02
+
+* Feature: added features: save/load all queue, save a queue item in file and insert in the queue or apply as a template to selected queue items.
+
+#2016.08.24
+
+* Feature: added macros to populate file prefixes and directories. Available keywords are: %c : container number, %u : username, %p : sample position, %s : sample name. Example: if a user name is "myName" and I select sample with name "sampleName" located in puck 1 position 3 then a temmplate: %u_%c-%p_%s -> myName_1- 3_sampleName
+* Feature: rotate oscillation axis with a mouse wheel. Key + and - to Zoom in/out. Shortcuts disabled when the queue is executing
+
 #2016.08.11.
 
 * Bug fix: Fixed and tested remote connection. 
