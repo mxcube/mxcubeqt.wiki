@@ -1,3 +1,9 @@
+#2016.09.30
+
+* Feature: new ApertureMockup and SlitsMockup hardware objects
+* Feature: disable almost all widgets during the queue execution and when the diffractometer is not ready. It is done via bricks signal/slots. Qt4_TreeBrick emits "enable_widgets" that is linked to almost all widget "enable_widget" slot.
+* Bug fix: enable interleave collections if more that one data collection entry exists. Previously it was always enabled if any two entries existed. Set number of snapshots for characterisation queue entry (previosly was ignored and always 1 snapshot was taken).
+
 #2016.09.26
 
 * Feature: swap points of a helical line
