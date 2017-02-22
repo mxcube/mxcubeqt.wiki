@@ -1,3 +1,9 @@
+#2017.02.22
+
+* Added feature to store gui file in json and yaml format. At the startup file format is detected from the suffix.
+* Added progressbar to the statusbar.
+* Fixed bug when connecting to the hardware object (when PySide was used).
+
 #2017.02.01. 
 
 * Added Qt5 supports. No need to pass qt version argument in the launch script. Now at the startup correct Qt version (4,5 or PySide) is detected.
