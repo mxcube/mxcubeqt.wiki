@@ -1,3 +1,9 @@
+#2017.02.27
+
+* Moved gui files to the ExampleFiles directory
+* Added checkbox to the confirmation dialog to enable/disable video recording of a rotating sample.
+* BugFix: added correct extraction of signals and slots (BlissFramework)
+
 #2017.02.22
 
 * Added feature to store gui file in json and yaml format. At the startup file format is detected from the suffix.
