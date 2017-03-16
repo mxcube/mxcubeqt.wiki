@@ -1,3 +1,7 @@
+## 2017.03.16
+
+* Feature: Store window size and position in a separate file (settings.dat). Directory where the file is located can be defined with command line argument --userFileDir. If no argument used then home directory is used. This feature solves mxcube/mxcube#154 
+
 ## 2017.03.15
 
 * Feature: Store animated gif of a rotating crystal before a collection. Gif appears as second image in ISPyB and EXI. User can disable gif recording by disabling checkbox in confirmation box.
