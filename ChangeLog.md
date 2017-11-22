@@ -1,3 +1,8 @@
+## 2017.11
+
+* Feature: One click centering. Use can right-click on the sample video and from menu select Create/Centering points. Then each click on the screen will create a new centering point. Pressing ESC escapes the mode.
+* Feature: If the loading of a hardware object from a brick fails then the brick is painted red. Argument optional=True will not paint widget red if loading fails.
+
 ## 2017.03.16
 
 * Feature: Store window size and position in a separate file (settings.dat). Directory where the file is located can be defined with command line argument --userFileDir. If no argument used then home directory is used. This feature solves mxcube/mxcube#154 
