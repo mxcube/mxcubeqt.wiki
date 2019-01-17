@@ -1,11 +1,11 @@
-This tutorial describes how to create a simple hardware objects and brick in the Qt4 version of MXCuBE.
+This tutorial describes how to create a simple hardware objects and brick in the Qt version of MXCuBE.
 During the tutorial you will create a configuration xml for a hardware object, write a simple hardware object and add a brick to the graphical user interface.
-To start the tutorial a running mxcube version with Qt4 graphics needs to be installed.
+To start the tutorial a running mxcube version with Qt graphics needs to be installed.
 
 # 1. Create configuration xml file
 
 Location of configuration files is passed with keyword argument `--hardwareRepository=`.
-By default configuration files are located in the `ExampleFiles/HardwareObjects.xml` directory. 
+By default configuration files are located in the `HardwareRepository/configuration/xml-qt` directory. 
 With text editor create a new xml file.
 
 ```bash
@@ -48,24 +48,24 @@ In the `__init__` method all attributes should be listed and in `init` method in
 
 # 3. Create brick
 
-Bricks are located in the `Bricks` directory. Name of the file should start with prefix **Qt4_**. 
+Bricks are located in the `Bricks` directory. The name of the file should end with **Brick** to allow importing bricks in the gui designer. 
 
 ```bash
-vi Qt4_TestBrick.py
+vi TestBrick.py
 ```
 
 ```python
-from PyQt4 import QtGui
-from PyQt4 import QtCore
 
-from BlissFramework.Qt4_BaseComponents import BlissWidget
+import QtImport
+
+from gui.BaseComponents import BaseWidget
 
 __category__ = "General"
 
-class Qt4_TestBrick(BlissWidget):
+class TestBrick(BaseWidget):
 
     def __init__(self, *args):
-        BlissWidget.__init__(self, *args)
+        BaseWidget.__init__(self, *args)
 
         # Hardware objects ----------------------------------------------------
         self.test_hwobj = None
@@ -73,23 +73,23 @@ class Qt4_TestBrick(BlissWidget):
         # Internal variables --------------------------------------------------
 
         # Properties ----------------------------------------------------------
-        self.addProperty('mnemonic', 'string', '')
+        self.add_property('mnemonic', 'string', '')
 
         # Signals ------------------------------------------------------------
 
         # Slots ---------------------------------------------------------------
 
         # Graphic elements ----------------------------------------------------
-        _main_gbox = QtGui.QGroupBox("Test brick", self)
-        self.test_ledit = QtGui.QLineEdit("", _main_gbox)
+        _main_gbox = QtImport.QGroupBox("Test brick", self)
+        self.test_ledit = QtImport.QLineEdit("", _main_gbox)
 
         # Layout --------------------------------------------------------------
-        _main_gbox_vlayout = QtGui.QVBoxLayout(_main_gbox)
+        _main_gbox_vlayout = QtImport.QVBoxLayout(_main_gbox)
         _main_gbox_vlayout.addWidget(self.test_ledit)
         _main_gbox_vlayout.setSpacing(2)
         _main_gbox_vlayout.setContentsMargins(0, 0, 0, 0)
 
-        _main_vlayout = QtGui.QVBoxLayout(self)
+        _main_vlayout = QtImport.QVBoxLayout(self)
         _main_vlayout.addWidget(_main_gbox)
         _main_vlayout.addStretch()
         _main_vlayout.setSpacing(0)
@@ -101,9 +101,9 @@ class Qt4_TestBrick(BlissWidget):
 
         # Other ---------------------------------------------------------------
 
-    def propertyChanged(self, property_name, old_values, new_value):
+    def property_changed(self, property_name, old_values, new_value):
         if property_name == "mnemonic":
-            self.test_hwobj = self.getHardwareObject(new_value)
+            self.test_hwobj = self.get_hardware_object(new_value)
             if self.test_hwobj is not None:
                 self.test_ledit.setText(str(self.test_hwobj.get_property_one()))
 ```
@@ -120,19 +120,19 @@ After adding the brick to the gui, you can change the name of the brick and edit
 
 ```python
         # Properties ----------------------------------------------------------
-        self.addProperty('mnemonic', 'string', '')
+        self.add_property('mnemonic', 'string', '')
 ```
 
 By clicking on the brick on the tree or on the gui preview, a table with properties is displayed. Set the value of property `mnemonic` to `test-config` (name of xml config file). 
 
 ```python
-    def propertyChanged(self, property_name, old_values, new_value):
+    def property_changed(self, property_name, old_values, new_value):
         if property_name == "mnemonic":
-            self.test_hwobj = self.getHardwareObject(new_value)
+            self.test_hwobj = self.get_hardware_object(new_value)
             if self.test_hwobj:
                 self.test_ledit.setText(str(self.test_hwobj.get_property_one()))
 ```
 
-Method `propertyChanged` is called once on the startup and is used to customize the brick. In this case property `mnemonic` is used to initialize hardware object and display value `123` on the LineEdit.
+Method `property_changed` is called once on the startup and is used to customize the brick. In this case property `mnemonic` is used to initialize hardware object and display value `123` on the LineEdit.
 
 More tutorials to be added...
