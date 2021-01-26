@@ -11,7 +11,7 @@ agreement has been signed for the development of mxCuBE with the following partn
 * [HZB] (http://www.helmholtz-berlin.de/)
 * [EMBL] (http://www.embl.org/)
 * [Global Phasing Ltd.] (http://www.globalphasing.com/)
-* [LBA] (https://www.cells.es/en)
+* [ALBA] (https://www.cells.es/en)
 * [DESY] (https://www.desy.de)
 
 MXCuBE is available as a Qt standalone application and as a web application optimized for remote access. 
